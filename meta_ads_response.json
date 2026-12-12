@@ -1,0 +1,49 @@
+{
+  "account_id": "act_123456789",
+  "account_name": "MorningCoffee Demo Account",
+  "currency": "USD",
+  "data": [
+    {
+      "campaign_id": "META_CAMPAIGN_001",
+      "campaign_name": "Coffee Sales Campaign",
+      "adset_id": "META_ADSET_001",
+      "adset_name": "Coffee Audience",
+      "ad_id": "META_AD_001",
+      "ad_name": "Morning Coffee Advertisement",
+      "date_start": "2026-12-12",
+      "date_stop": "2026-12-12",
+      "impressions": "10000",
+      "reach": "7500",
+      "clicks": "500",
+      "outbound_clicks": [
+        {
+          "action_type": "outbound_click",
+          "value": "350"
+        }
+      ],
+      "spend": "150.00",
+      "cpc": "0.30",
+      "cpm": "15.00",
+      "ctr": "5.00",
+      "actions": [
+        {
+          "action_type": "purchase",
+          "value": "2"
+        }
+      ],
+      "action_values": [
+        {
+          "action_type": "purchase",
+          "value": "33.75"
+        }
+      ],
+      "purchase_roas": [
+        {
+          "action_type": "purchase",
+          "value": "0.225"
+        }
+      ],
+      "attribution_setting": "7-day click, 1-day view"
+    }
+  ]
+}
