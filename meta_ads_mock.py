@@ -15,8 +15,8 @@ ROOT = Path(__file__).resolve().parent
 RESPONSE_FILE = ROOT / "meta_ads_response.json"
 GRAPH_API_VERSION = os.environ.get("META_GRAPH_API_VERSION", "v27.0")
 ACCESS_TOKEN = os.environ.get("META_ADS_ACCESS_TOKEN", "dev-meta-token")
-HOST = os.environ.get("META_MOCK_HOST", "127.0.0.1")
-PORT = int(os.environ.get("META_MOCK_PORT", "8001"))
+HOST = os.environ.get("META_MOCK_HOST", "0.0.0.0")
+PORT = int(os.environ.get("PORT", os.environ.get("META_MOCK_PORT", "8001")))
 INSIGHTS_PATH = re.compile(r"^/(?:v\d+\.\d+/)?act_\d+/insights/?$")
 
 
@@ -75,5 +75,5 @@ class MetaAdsMockHandler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     print(f"Meta Ads Insights mock listening at http://{HOST}:{PORT}")
     print(f"Request path: /{GRAPH_API_VERSION}/act_123456789/insights")
-    print("Use the development token 'dev-meta-token' unless META_ADS_ACCESS_TOKEN is set.")
+    print("Meta Ads mock server started.")
     ThreadingHTTPServer((HOST, PORT), MetaAdsMockHandler).serve_forever()
